@@ -10,9 +10,9 @@
 
 Software Engineer at **Santander Digital Services**, Madrid. Graduated from **Universidad Europea de Madrid**.
 
-My day job lives in Santander's private enterprise GitHub. This account is where I park ideas. Something catches my attention — usually a question I cannot settle by reading about it — and I build the smallest thing that answers it, measure whether it actually worked, and stop there. *How far can a network be compressed before it stops working. Can a ballot be verifiable without anyone holding the voter's identity. What does coordination actually buy a fleet of vehicles. Why should a passing test fail because a `div` moved.*
+My day job lives in Santander's private enterprise GitHub. This account is where I park ideas. Something catches my attention (usually a question I cannot settle by reading about it) and I build the smallest thing that answers it, measure whether it actually worked, and stop there. *How far can a network be compressed before it stops working? Can a ballot be verifiable without anyone holding the voter's identity? What does coordination actually buy a fleet of vehicles. Why should a passing test fail because a `div` moved?*
 
-So: no tutorials, no clones, nothing half-finished left as a placeholder. Small projects, one idea each. They all run, and every number below comes out of the code rather than out of a claim.
+So: no tutorials, no clones. Small projects, one idea each. They all run, and every number below comes out of the code rather than out of a claim.
 
 ---
 
@@ -108,12 +108,6 @@ The interesting part is not the automation. It is treating locator drift as a pr
 University work, still up because it is the same reflex with less range.
 
 **[IA_prediccion_precio_BTC](https://github.com/SantiagoBarreiroCampos/IA_prediccion_precio_BTC)** <sub>`Jupyter` `pandas` `scikit-learn`</sub> — Bitcoin price modelling from historical market data, feature engineering and model comparison worked end to end.
-
-**[InteligenciaArtificial](https://github.com/SantiagoBarreiroCampos/InteligenciaArtificial)** <sub>`Jupyter`</sub> — the AI coursework the notebooks above grew out of.
-
-**[ProyectoDeComputacion1](https://github.com/SantiagoBarreiroCampos/ProyectoDeComputacion1)** <sub>`Python`</sub> — early university computing project.
-
-**[Eventell.ProyIng](https://github.com/SantiagoBarreiroCampos/Eventell.ProyIng)** <sub>`Java`</sub> — first-year engineering project, and my first real codebase.
 
 ---
 
